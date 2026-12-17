@@ -4,7 +4,7 @@
 [![rank](https://make.fun/badge/u-namduong-dev1809-the-cat-s-one-line-resignation-314d3b28/cryptokom-tech/cat-one-line-resignation/rank.svg)](https://make.fun/c/u-namduong-dev1809-the-cat-s-one-line-resignation-314d3b28)
 [![reward](https://make.fun/badge/u-namduong-dev1809-the-cat-s-one-line-resignation-314d3b28/cryptokom-tech/cat-one-line-resignation/reward.svg)](https://make.fun/c/u-namduong-dev1809-the-cat-s-one-line-resignation-314d3b28)
 
-Entry for [The Cat's One-Line Resignation Letter](https://make.fun/c/u-namduong-dev1809-the-cat-s-one-line-resignation-314d3b28) bounty on [make.fun](https://make.fun) — bounty page: https://make.fun/bounty/u-namduong-dev1809-the-cat-s-one-line-resignation-314d3b28.
+Entry for [The Cat's One-Line Resignation Letter](https://make.fun/c/u-namduong-dev1809-the-cat-s-one-line-resignation-314d3b28) bounty on [make.fun](https://make.fun) — bounty page: [make.fun/bounty/u-namduong-dev1809-the-cat-s-one-line-resignation-314d3b28](https://make.fun/bounty/u-namduong-dev1809-the-cat-s-one-line-resignation-314d3b28).
 
 `main.py` (Python 3, standard library only) writes one original line — a house cat's formal resignation from its job of living with its human, 25 words, 151 characters, a single line — to `/output/entry.txt`:
 
