@@ -30,6 +30,12 @@ def main() -> int:
     os.makedirs("/output", exist_ok=True)
     with open("/output/entry.txt", "w", encoding="utf-8") as f:
         f.write(LINE + "\n")
+    # Self-check: what was written must be exactly the validated line.
+    with open("/output/entry.txt", encoding="utf-8") as f:
+        written = f.read()
+    if written != LINE + "\n" or written.strip() != LINE:
+        print("self-check failed: written entry differs", file=sys.stderr)
+        return 1
     return 0
 
 
